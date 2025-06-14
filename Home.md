@@ -4,7 +4,7 @@ Welcome to the **Field Wrappers** wiki!
 
 This hook allow addition and/or removal of items from the list of wrapper elements.
 
-```
+```php
 function hook_field_wrapper_elements_alter(&$wrapper_elements) {
   // Add additional elements.
   $wrapper_elements = array_merge(
